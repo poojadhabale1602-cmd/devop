@@ -1,1 +1,1 @@
-# this is read me file we are doing dayops workshop
+# this is the devops workshop
